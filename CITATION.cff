@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these proven-optimal BIKE addition chains or constant-time CRT inversion kernels, please cite this release."
+title: "Proven-Optimal Itoh-Tsujii Addition Chains and Symmetric CRT VPCLMULQDQ Keygen Inversion for NIST Round 4 BIKE (BIKE-L1, BIKE-L3, BIKE-L5)"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/pqc-bike-optimal-keygen-inversion"
+keywords:
+  - post-quantum cryptography
+  - BIKE
+  - Itoh-Tsujii inversion
+  - shortest addition chains
+  - VPCLMULQDQ

@@ -1,0 +1,21 @@
+{
+  "title": "Proven-Optimal Itoh-Tsujii Addition Chains and Symmetric CRT VPCLMULQDQ Keygen Inversion for NIST Round 4 BIKE (BIKE-L1, BIKE-L3, BIKE-L5)",
+  "upload_type": "software",
+  "description": "Exhaustively proven shortest Itoh-Tsujii addition chains for constant-time polynomial inversion in F_2[x]/(x^r - 1) across all three NIST Round 4 BIKE levels (BIKE-L1=16, BIKE-L3=18, BIKE-L5=18 \u2014 strictly improving awslabs/bike-kem's 19-multiplication binary chain on BIKE-L5 by 1 full 40,973-bit ring multiplication and 51 repeated squarings at AWS's K_SQR_THR=64 threshold), combined with symmetric CRT VPCLMULQDQ multipliers (doi:10.5281/zenodo.25122153) to cut total 64-bit pclmulqdq per inversion by -48.3% to -70.0% vs binary-chain recursive Karatsuba (BIKE-L1=43,296, BIKE-L3=114,048, BIKE-L5=214,812; measured 1.58x/1.38x/1.88x faster on Intel Core i7-14650HX vs bundled binary-chain Karatsuba) with standalone C++20 bit-exact a*a^-1==1 verification and IDA* optimality proof.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "post-quantum cryptography",
+    "BIKE",
+    "Itoh-Tsujii",
+    "addition chains",
+    "polynomial inversion",
+    "VPCLMULQDQ"
+  ],
+  "license": "mit",
+  "version": "1.0.0"
+}
